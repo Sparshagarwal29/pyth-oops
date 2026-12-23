@@ -2,7 +2,7 @@
 # a python object is called itreator is it has :
 # a) __iter__() --> return the iterator object itself 
 # b) __next__() --> returns the next item in the sequence 
-# 
+# itreable is something like which is loopable like a list which is itreable  
 
 import random
 class dice :
